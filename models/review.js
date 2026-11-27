@@ -20,13 +20,23 @@ const reviewSchema = new Schema(
             required: true,
             index: true,
         },
-        stars: { type: Number, required: true, min: 1, max: 5 },
-        comment: { type: String, maxlength: 500 },
+        stars: { 
+            type: Number, 
+            required: true,
+             
+            min: 1, max: 5 
+        },
+        comment: { 
+            type: String, 
+            maxlength: 500 
+        },
         role: {
             type: String,
             enum: ["poster", "writer"],
             required: true,
         },
+       
+
     },
     { timestamps: true }
 );
